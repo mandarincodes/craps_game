@@ -1,2 +1,11 @@
-# craps_game
-A Python command-line simulation of the casino dice game **Craps**, built using object-oriented programming and the `random` library. Roll two dice to win instantly on a 7 or 11, lose on 2, 3, or 12, or establish a "goal" number to roll again before hitting a 7.
+# Craps dice game
+
+Run this command in the folder containing `craps_game.py` with Python 3.6 or newer installed.
+
+```bash
+python craps_game.py
+```
+
+The game uses Python’s built-in random module and plays one round automatically. It prints both dice and their sum on each roll.
+
+On the first roll, 7 or 11 wins and 2, 3 or 12 loses. Any other sum becomes your goal. Roll the goal again to win. If 7 comes first, the casino wins.
